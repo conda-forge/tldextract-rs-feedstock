@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: tldextract-rs
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/halcyon-past/tldextract-rs/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1503b214d6654adaa23b9f9467840d9d1b5169bdc902ead8a62dbd8b7512c93e
+  sha256: 3f24c6b70ab1d7c5d87af67c2395aae37031b3ffa4e42b4c66d51a23579363aa
 
 build:
-  number: 1
+  number: 0
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - ${{ PYTHON }} -m pip install . -vv
